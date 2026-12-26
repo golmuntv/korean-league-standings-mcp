@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.golmuntv/korean-league-standings-mcp",
+  "title": "Korean League Standings",
+  "description": "Standings for South Korean pro leagues: KBO, K League 1 and 2, KBL, WKBL and the V-League.",
+  "websiteUrl": "https://thesportswave.net/developers",
+  "repository": {
+    "url": "https://github.com/golmuntv/korean-league-standings-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/golmuntv/korean-league-standings-mcp/releases/download/v0.1.0/korean-league-standings-mcp-0.1.0.mcpb",
+      "version": "0.1.0",
+      "fileSha256": "207da542fb4aaf79a77cd56932f742ac1b384b9752be8a254e1387227147b2e0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

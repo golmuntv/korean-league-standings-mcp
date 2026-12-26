@@ -52,6 +52,12 @@ You need Node.js 18 or later. The server runs over stdio.
 claude mcp add korean-league-standings -- npx -y github:golmuntv/korean-league-standings-mcp
 ```
 
+### One-file bundle (.mcpb)
+
+Download `korean-league-standings-mcp-0.1.0.mcpb` from the [latest release](https://github.com/golmuntv/korean-league-standings-mcp/releases/latest) and open it with a client that installs MCP bundles, such as Claude Desktop. The bundle carries its own dependencies, so nothing is fetched from npm.
+
+In the [MCP Registry](https://registry.modelcontextprotocol.io) the server is named `io.github.golmuntv/korean-league-standings-mcp`.
+
 ### From a clone
 
 ```bash

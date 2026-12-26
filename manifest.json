@@ -1,0 +1,38 @@
+{
+  "manifest_version": "0.3",
+  "name": "korean-league-standings-mcp",
+  "display_name": "Korean League Standings",
+  "version": "0.1.0",
+  "description": "Standings for South Korean pro leagues: KBO, K League 1 and 2, KBL, WKBL and the V-League.",
+  "long_description": "Read-only MCP server for the league tables of South Korean professional sport: KBO baseball, K League 1 and 2 football, KBL and WKBL basketball, and the men's and women's V-League volleyball. Team names come in English and Korean. No API key or account is needed. Data is served by the free GOLMUN TV standings API and refreshed about every ten minutes; answers end with a link to the league's official table and a credit line.",
+  "author": {
+    "name": "GOLMUN TV",
+    "url": "https://thesportswave.net/developers"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/golmuntv/korean-league-standings-mcp"
+  },
+  "homepage": "https://thesportswave.net/developers",
+  "documentation": "https://github.com/golmuntv/korean-league-standings-mcp#readme",
+  "support": "https://github.com/golmuntv/korean-league-standings-mcp/issues",
+  "server": {
+    "type": "node",
+    "entry_point": "index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/index.js"]
+    }
+  },
+  "tools": [
+    { "name": "list_leagues", "description": "List the leagues covered, with slug, sport and current season." },
+    { "name": "get_standings", "description": "Get the current table of one league." },
+    { "name": "find_team", "description": "Find a team by English or Korean name and return its rank and record." }
+  ],
+  "keywords": ["sports", "standings", "korea", "kbo", "k-league", "kbl", "wkbl", "v-league", "baseball", "football", "basketball", "volleyball"],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": { "node": ">=18.0.0" }
+  }
+}
