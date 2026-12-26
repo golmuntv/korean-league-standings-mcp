@@ -1,0 +1,49 @@
+{
+  "name": "korean-league-standings-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for South Korean professional league standings: KBO, K League 1 and 2, KBL, WKBL and the V-League. English and Korean team names, no API key.",
+  "type": "module",
+  "bin": {
+    "korean-league-standings-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "sports",
+    "standings",
+    "korea",
+    "kbo",
+    "k-league",
+    "kbl",
+    "wkbl",
+    "v-league"
+  ],
+  "author": "GOLMUN TV (https://thesportswave.net/developers)",
+  "license": "MIT",
+  "homepage": "https://thesportswave.net/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/golmuntv/korean-league-standings-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/golmuntv/korean-league-standings-mcp/issues"
+  },
+  "mcpName": "io.github.golmuntv/korean-league-standings-mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
